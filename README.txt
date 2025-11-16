@@ -1,6 +1,3 @@
-Names: Thomas Moukabary
-Team alias: ALIAS
-
 This program builds a basic hash table that stores words using chaining. It first reads how many slots 
 there are (k) and then loads a list of words from the input. Each word gets sent to a slot based on a 
 hash function I wrote (a simple djb2-style hash that gives the same result every time). Every slot is 
